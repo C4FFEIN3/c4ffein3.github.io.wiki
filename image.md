@@ -17,3 +17,14 @@
 # 2022-07-29-hadoop_spark
 ![Untitled-00](https://user-images.githubusercontent.com/57282971/182781907-cc60efb8-382c-4234-9311-8071529842ce.png)
 ![Untitled-01](https://user-images.githubusercontent.com/57282971/182781912-d10b6f79-86b6-4cdc-8a33-a9814c175ddc.png)
+# 2022-08-09-multinodeHDFS
+![Untitled](https://user-images.githubusercontent.com/57282971/183603076-6fdfa7e0-5388-4db3-b1cb-c8be5b7cc1eb.png)
+![Untitled 1](https://user-images.githubusercontent.com/57282971/183603078-7c540526-734f-45b5-ba6c-c7ef88569379.png)
+![Untitled 2](https://user-images.githubusercontent.com/57282971/183603084-1ae94810-b702-43a3-9cb5-b1dfd7284b59.png)
+![Untitled 3](https://user-images.githubusercontent.com/57282971/183603087-1d7b9617-a5b2-4314-9e65-0267a623a81f.png)
+![Untitled 4](https://user-images.githubusercontent.com/57282971/183603093-e2367177-8592-4d88-a611-3134f88e74eb.png)
+![Untitled 5](https://user-images.githubusercontent.com/57282971/183603095-1b323732-9962-4af9-b70f-a5f978ef2d7f.png)
+![Untitled 6](https://user-images.githubusercontent.com/57282971/183603100-24f85233-3cf8-46c5-8986-5b262215ef5f.png)
+![Untitled 7](https://user-images.githubusercontent.com/57282971/183603101-3d6f0372-5df2-4661-bc80-4a5313fe727e.png)
+![Untitled 8](https://user-images.githubusercontent.com/57282971/183603105-99a8b0f0-7f0b-4073-9ec1-ac804fbab0a0.png)
+
