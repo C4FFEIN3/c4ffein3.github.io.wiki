@@ -27,4 +27,7 @@
 ![Untitled 6](https://user-images.githubusercontent.com/57282971/183603100-24f85233-3cf8-46c5-8986-5b262215ef5f.png)
 ![Untitled 7](https://user-images.githubusercontent.com/57282971/183603101-3d6f0372-5df2-4661-bc80-4a5313fe727e.png)
 ![Untitled 8](https://user-images.githubusercontent.com/57282971/183603105-99a8b0f0-7f0b-4073-9ec1-ac804fbab0a0.png)
+# 2022-08-16-fio_hdfs
+![Untitled](https://user-images.githubusercontent.com/57282971/184828434-01b0df51-c364-4acf-9309-069088c863bc.png)
+
 
