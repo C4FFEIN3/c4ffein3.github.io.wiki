@@ -55,3 +55,9 @@
 ![bfq3](https://user-images.githubusercontent.com/57282971/229330977-4c75f694-97f8-453c-a0c1-3c94704105d3.png)
 ![kyber](https://user-images.githubusercontent.com/57282971/229331026-7f1873db-5aaa-4478-ac3d-da3e76d48d3b.png)
 
+# 2023-04-27-hdd
+![platter](https://user-images.githubusercontent.com/57282971/234841737-7d363cba-0ab9-4ae2-a395-79a436a9c0ef.png)
+![track](https://user-images.githubusercontent.com/57282971/234841823-82d2055d-ff58-40cb-b9ba-75e82a98b20b.png)
+![sector](https://user-images.githubusercontent.com/57282971/234841892-7a5d2f20-73cb-4f53-b45f-ad2abb4b3cc5.png)
+![cylinder](https://user-images.githubusercontent.com/57282971/234841942-a668ee9c-e17b-4a01-99d1-170bd12d1230.png)
+
