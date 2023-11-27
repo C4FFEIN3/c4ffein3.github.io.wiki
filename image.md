@@ -62,6 +62,6 @@
 ![cylinder](https://user-images.githubusercontent.com/57282971/234841942-a668ee9c-e17b-4a01-99d1-170bd12d1230.png)
 
 # 2023-11-27-numa
-![cmp](https://github.com/C4FFEIN3/c4ffein3.github.io/assets/57282971/00529582-4c9f-4ab2-89db-47958348ca02)
+![smp](https://github.com/C4FFEIN3/c4ffein3.github.io/assets/57282971/00529582-4c9f-4ab2-89db-47958348ca02)
 ![numa](https://github.com/C4FFEIN3/c4ffein3.github.io/assets/57282971/432e3472-814e-4717-85c0-765d6f737938)
-![smp](https://github.com/C4FFEIN3/c4ffein3.github.io/assets/57282971/833af338-2184-4100-be35-4b08ce2b3c66)
+![cmp](https://github.com/C4FFEIN3/c4ffein3.github.io/assets/57282971/833af338-2184-4100-be35-4b08ce2b3c66)
